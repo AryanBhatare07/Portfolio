@@ -2,9 +2,9 @@ import type { NavItem, ExperienceItem, ProjectItem, SkillCategory, Certification
 import { Trophy, Users, Flag, Medal } from 'lucide-react';
 
 export const SOCIAL_LINKS = {
-  github: "https://github.com/Parasadkurkar",
-  linkedin: "www.linkedin.com/in/paras-adkurkar-56925325b",
-  email: "https://mail.google.com/mail/?view=cm&fs=1&to=parasadkurkar37@gmail.com"
+  github: "https://github.com/AryanBhatare07",
+  linkedin: "https://www.linkedin.com/in/aryan-bhatare/",
+  email: "https://mail.google.com/mail/?view=cm&fs=1&to=aryanbhatare07@gmail.com"
 };
 
 export const NAV_ITEMS: NavItem[] = [
@@ -16,98 +16,87 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'Contact', to: 'contact' },
 ];
 
-export const ABOUT_TEXT = "I am a Computer Engineer and technology enthusiast with a strong passion for building modern, scalable, and user-friendly digital experiences. I specialize in full stack development using the MERN stack, crafting robust solutions with a focus on performance, system architecture, and clean code. My expertise lies in developing custom web applications that bridge the gap between complex backend logic and intuitive frontend design. I enjoy working on challenging engineering problems and creating software products that make a real impact.";
+export const ABOUT_TEXT = "I'm a Computer Engineering graduate and aspiring Full-Stack + AI Developer who enjoys building responsive web applications and intelligent AI-powered solutions. I work with React.js, Node.js, Express.js, and MongoDB, while continuously exploring Python, TypeScript, and AI technologies. I'm passionate about learning, problem-solving, and turning ideas into real-world applications.";
 
 export const EXPERIENCE_DATA: ExperienceItem[] = [
   {
-    title: "Artificial Intelligence Intern",
-    company: "SCPL",
-    period: "DEC 2025 – Present",
+    title: "Full Stack Developer Intern",
+    company: "SapphireIQ",
+    period: "OCT 2026 – Present",
     description: [
-      "Working on Python-based AI and automation solutions to address real-world business use cases. Responsibilities include developing intelligent automation scripts, integrating machine learning models, handling structured and unstructured data, and optimizing workflows to improve efficiency and accuracy. Gaining hands-on experience with AI-driven problem solving and end-to-end automation pipelines."
+      "Working on full-stack web development projects, focusing on building responsive and user-friendly web applications. Responsibilities include developing frontend components using React.js, building RESTful APIs with Node.js and Express.js, integrating MongoDB databases, implementing authentication, and managing frontend-backend communication. Gaining hands-on experience in real-world application development, debugging, and improving application functionality while strengthening problem-solving and software development skills."
     ]
   }
 ];
 
 export const PROJECTS_DATA: ProjectItem[] = [
   {
-    title: "E-Waste Facility Locator",
-    category: "React.js & Node.js",
-    description: "A full-stack MERN web application that helps users locate nearby certified e-waste disposal and recycling centers using interactive maps, educational tools, and smart prediction features.",
-    tags: ["React.js 15", "Node.js", "MongoDB", "tailwindcss"],
-    image: "/images/e-seva.png",
-    liveUrl: "https://miniproject-10-frontend.onrender.com"
-  },
-  {
-    title: "Edemy LMS",
+    title: "NexusAI – AI-Powered Multi-Agent Assistant",
     category: "Full Stack",
-    description: "A comprehensive Learning Management System for creating and consuming courses, featuring Stripe payments and Cloudinary media management.",
-    tags: ["React", "Node.js", "MongoDB", "Stripe"],
-    image: "/images/edemy.png",
-    liveUrl: "https://lms-edemy-8xy7.vercel.app"
+    description: "Built and deployed an AI-powered assistant using a microservices architecture and LangGraph-based agents for chat, web search, code generation, PDF Q&A, document creation, and image analysis. Integrated Firebase authentication, Redis sessions, MongoDB, Qdrant vector search, and Cloudinary for a scalable AI application.",
+    tags: ["React.js", "Node.js", "MongoDB", "LangChain", "LangGraph", "Redis", "Qdrant", "Firebase"],
+    image: "/images/nexusAI.png",
+    liveUrl: "https://nexus-ai-navy-mu.vercel.app/"
   },
   {
-    title: "MedXpert-Ecommerce-website",
+    title: "NotesGenix",
+    category: "Full Stack",
+    description: "Built an AI-powered study platform that generates exam-focused notes, quick revisions, important questions, diagrams, and charts using Google Gemini. Includes Google authentication, note history, PDF downloads, and a credit-based payment system to help students study more efficiently.",
+    tags: ["React", "Node.js", "Express.js", "MongoDB", " Gemini API", "Tailwind CSS ", "Stripe"],
+    image: "/images/notesgenix.png",
+    liveUrl: "https://notesgenix-aiclient.onrender.com"
+  },
+  {
+    title: "Expense Tracker & Analytics Platform",
     category: "MERN Stack",
-    description: "Developed a full-stack medicine delivery platform using MongoDB, Express.js, React.js, and Node.js. The application enables users to browse medicines, upload prescriptions, place orders, and track deliveries. Implemented secure authentication, RESTful APIs, cart management, and admin dashboard for inventory and order management. Designed responsive UI for seamless user experience.",
-    tags: ["React", "node.js", "MongoDB"],
-    image: "/images/Medxpert.png",
-    liveUrl: "https://medxpert-ecommerce.vercel.app"
+    description: "Developed a full-stack expense management application for tracking income and expenses, with secure authentication, financial dashboards, date-based analytics, Excel exports, and an integrated Gemini AI assistant for intelligent financial insights.",
+    tags: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Axios"],
+    image: "/images/expenseTracker.png",
+    liveUrl: "https://expense-tracker-eight-gamma-21.vercel.app/"
   },
   {
-    title: "KlearProp",
-    category: "WordPress",
-    description: "Mumbai-based real estate brokerage platform handling 10,000+ visitors. optimized for lead generation and high-performance.",
-    tags: ["WordPress", "PHP", "Lead Gen"],
-    image: "/images/klearprop.png",
-    liveUrl: "https://klearprop.com"
-  },
-  {
-    title: "The Turquoise Weddings",
-    category: "WordPress",
-    description: "International wedding planner portfolio for clients in Europe, Canada, and India, featuring a visually rich custom theme.",
-    tags: ["WordPress", "Design", "Portfolio"],
-    image: "/images/turquoise.png",
-    liveUrl: "https://theturquoiseweddings.com"
-  },
-  {
-    title: "VJCC Culinary Arts",
-    category: "Shopify",
-    description: "Dubai-based culinary institute platform acting as a hybrid e-commerce store for courses and merchandise.",
-    tags: ["Shopify", "Education", "Web Design"],
-    image: "/images/vjcc.png",
-    liveUrl: "https://vjccculinaryarts.com"
+    title: "Airbnb Clone",
+    category: "MERN Stack",
+    description: "Full-stack property rental platform where users can explore listings, book stays, and manage properties. Features secure authentication, booking management, reviews, and cloud-based image uploads.",
+    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"],
+    image: "/images/airbnb.png",
+    liveUrl: "https://airbnb-clone-rho-nine-85.vercel.app/"
   }
 ];
 
 export const SKILLS_DATA: SkillCategory[] = [
   {
     title: "Core Stack",
-    skills: ["MERN Stack", "React.js", "Node.js", "TypeScript", "Next.js", "Redux"]
+    skills: ["MERN Stack", "React.js", "Node.js", "Express.js", "Tailwind", "Redux"]
   },
   {
     title: "GenAI & Automation",
-    skills: ["Chatbot Integration", "RAG Pipelines", "LLM APIs (Gemini/OpenAI)", "LangChain", "AI Agents"]
+    skills: [
+      "LLM API Integration (Gemini, Groq, OpenRouter)",
+      "RAG Pipelines",
+      "LangChain",
+      "LangGraph",
+      "AI Agents & Tool Calling",
+      "Prompt Engineering",
+      "Vector Databases (Qdrant)",
+      "AI-powered Automation"
+    ]
   },
   {
     title: "Languages & Scripting",
-    skills: ["JavaScript (ES6+)", "Python", "HTML5", "CSS3", "C++", "SQL"]
+    skills: ["JavaScript (ES6+)", "Python", "HTML5", "CSS3", "SQL"]
   },
   {
     title: "Backend & Databases",
-    skills: ["MongoDB", "Express.js", "Prisma", "Firebase", "REST APIs", "GraphQL"]
+    skills: ["MongoDB", "Express.js", "Firebase", "REST APIs"]
   },
   {
     title: "DevOps & Cloud Hosting",
-    skills: ["AWS", "Hostinger", "GoDaddy", "Docker", "Vercel", "CI/CD Pipelines"]
-  },
-  {
-    title: "Testing & Security",
-    skills: ["Selenium", "JIRA", "Burp Suite", "OWASP Top 10", "Manual Testing"]
+    skills: ["AWS", "Docker", "Vercel", "CI/CD Pipelines"]
   },
   {
     title: "Tools & Management",
-    skills: ["Git & GitHub", "Postman", "Agile/Scrum", "Figma", "VS Code"]
+    skills: ["Git & GitHub", "Postman", "VS Code"]
   }
 ];
 
@@ -119,38 +108,38 @@ export type CertificationItemExtended = CertificationItem & {
 
 export const CERTIFICATIONS_DATA: CertificationItemExtended[] = [
   {
-    name: "Javascript Basics",
-    issuer: "HackeRank",
-    image: "https://cdn.simpleicons.org/hackerrank/2F8D46",
-    credentialUrl: "/images/certificates/javaScript basic.pdf",
+    name: "React JS",
+    issuer: "W3 Schools",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/W3Schools_logo.svg/1280px-W3Schools_logo.svg.png",
+    credentialUrl: "/images/certificates/react.webp",
     logoBgColor: 'white'
   },
   {
-    name: "SQL Advanced",
-    issuer: "HackerRank",
-    image: "https://cdn.simpleicons.org/hackerrank/2F8D46",
-    credentialUrl: "/images/certificates/SQL-Advanced.pdf",
+    name: "SQL",
+    issuer: "Great Learning",
+    image: "https://d1vwxdpzbgdqj.cloudfront.net/s3-public-images/learning-partners/greatlearning-brand.svg",
+    credentialUrl: "/images/certificates/Sql.pdf",
     logoBgColor: 'white'
   },
   {
-    name: "Programing Fundamentals using Python",
-    issuer: "Infosys Springboard",
-    image: "https://cdn.simpleicons.org/infosys/2F8D46",
-    credentialUrl: "images/certificates/infosys.jpg",
+    name: "Generative AI Literacy",
+    issuer: "Simplilearn",
+    image: "https://www.simplilearn.com/ice9/new_logo.svgz",
+    credentialUrl: "images/certificates/genai.pdf",
     logoBgColor: 'white'
   },
   {
-    name: "Cybersecurity Foundations",
-    issuer: "TechMahindra",
-    image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Tech_Mahindra_New_Logo.svg",
-    credentialUrl: "images/certificates/cyber.jpg",
+    name: "Software	Engineering	Job	Simulation",
+    issuer: "Skyscanner",
+    image: "https://logos-world.net/wp-content/uploads/2022/05/Skyscanner-Logo.jpg",
+    credentialUrl: "images/certificates/Skyscanner certificate.pdf",
     logoBgColor: 'white'
   },
   {
-    name: "Build With India Competition Certificate",
-    issuer: "HAck WITH INDIA",
-    image: "https://www.hackwithindia.in/Logo/HWI%20Black.svg",
-    credentialUrl: "images/certificates/buildwindia.jpg",
+    name: "Programming Fundamentals using Python",
+    issuer: "Infosys",
+    image: "https://th.bing.com/th/id/ODF.pxELF3NNsy95u7CqLo-lZw?w=32&h=32&qlt=90&pcl=fffffa&o=6&pid=1.2",
+    credentialUrl: "images/certificates/infosys.pdf",
     logoBgColor: 'white'
   }
 ];

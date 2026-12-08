@@ -50,7 +50,7 @@ const Hero: React.FC = () => {
 
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight mb-4 mix-blend-overlay">
             <span className="inline-block text-slate-400 mr-3 md:mr-5 font-light">I am</span>
-            <span className="inline-block animate-flicker" style={{ animationDelay: '1.8s' }}>Paras Adkurkar</span>
+            <span className="inline-block animate-flicker" style={{ animationDelay: '1.8s' }}>Aryan Bhatare</span>
           </h1>
 
           <div className={`h-px w-full max-w-md bg-gradient-to-r from-transparent via-cyber-primary/50 to-transparent mx-auto my-8 transition-transform duration-1000 ${lightsOn ? 'scale-x-100' : 'scale-x-0'}`} />
